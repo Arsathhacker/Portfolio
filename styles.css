@@ -1073,9 +1073,9 @@ body {
 }
 
 .modal-content.cv-modal {
-  max-width: 1320px;
-  width: 96vw;
-  padding: 24px 32px;
+  max-width: 1120px;
+  width: 92vw;
+  padding: 28px 36px;
 }
 
 .cert-link-card,

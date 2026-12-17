@@ -151,10 +151,10 @@ function openViewerModal(title, url, isPrintable = false) {
   const isPdf = /\.pdf$/i.test(url);
   const viewerUrl = isPdf ? `${url}#toolbar=0&navpanes=0&view=FitH` : url;
   const viewerHtml = isImage
-    ? `<div style="text-align:center; padding: 12px; max-height:86vh; overflow:auto;"><img src="${viewerUrl}" alt="${title}" style="max-width:100%; max-height:82vh; width:auto; height:auto; border-radius:8px; box-shadow: 0 0 28px rgba(34, 211, 238, 0.25);" /></div>`
+    ? `<div style="text-align:center; padding: 16px; max-height:80vh; overflow:auto;"><img src="${viewerUrl}" alt="${title}" style="max-width:100%; max-height:74vh; width:auto; height:auto; border-radius:8px; box-shadow: 0 0 28px rgba(34, 211, 238, 0.25);" /></div>`
     : isPrintable
-      ? `<iframe id="cvFrame" src="${viewerUrl}" style="width: 100%; height: 85vh; border: 1px solid var(--border-glow); border-radius: 8px; background: #fff;"></iframe>`
-      : `<div style="padding: 8px 12px;"><iframe id="cvFrame" src="${viewerUrl}" style="width: 100%; aspect-ratio: 1.414 / 1; max-height: 84vh; border: 1px solid var(--neon-cyan); border-radius: 8px; background: #fff; box-shadow: 0 0 28px rgba(34, 211, 238, 0.25);"></iframe></div>`;
+      ? `<iframe id="cvFrame" src="${viewerUrl}" style="width: 100%; height: 82vh; border: 1px solid var(--border-glow); border-radius: 8px; background: #fff;"></iframe>`
+      : `<div style="padding: 12px 16px;"><iframe id="cvFrame" src="${viewerUrl}" style="width: 100%; aspect-ratio: 1.414 / 1; max-height: 76vh; border: 1px solid var(--neon-cyan); border-radius: 8px; background: #fff; box-shadow: 0 0 28px rgba(34, 211, 238, 0.25);"></iframe></div>`;
 
   modalBody.innerHTML = `
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-right: 28px;">
